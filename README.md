@@ -24,7 +24,7 @@ pip install django-versatileimagefield
 
 ## الكلمات اللي بتضيفها
 
-**577 عنصراً عربياً** (الدوال: 546، الثوابت: 31).
+**575 عنصراً عربياً** (الدوال: 544، الثوابت: 31).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -318,8 +318,6 @@ pip install django-versatileimagefield
 | `تيستس_داتاموديل_انسوير_تيست_أساس_تيست_جلب_ديسبلي_قيمة_ونكنون_ستشيما` | `tests.datamodel.answer.test_base.test_get_display_value_unknown_schema` | دالة |
 | `تيستس_داتاموديل_انسوير_تيست_أساس_تيست_جلب_ديسبلي_قيمة_ينتيجير` | `tests.datamodel.answer.test_base.test_get_display_value_integer` | دالة |
 | `تيستس_داتاموديل_انسوير_تيست_أساس_تيست_هل_يتيرابل_ستشيما` | `tests.datamodel.answer.test_base.test_is_iterable_schema` | دالة |
-| `تيستس_داتاموديل_انسوير_تيست_انسوير_تيست_بلانك_كويستيون_اسم` | `tests.datamodel.answer.test_answer.test_blank_question_name` | دالة |
-| `تيستس_داتاموديل_انسوير_تيست_انسوير_تيست_كويستيون_اسم` | `tests.datamodel.answer.test_answer.test_question_name` | دالة |
 | `تيستس_داتاموديل_انسوير_تيست_تابلينسويريليمينت_تيست_تابل_انسوير_دتيب_وبجيكت` | `tests.datamodel.answer.test_tableanswerelement.test_table_answer_dtype_object` | دالة |
 | `تيستس_داتاموديل_انسوير_تيست_تابلينسويريليمينت_تيست_تابل_انسوير_نو_انسوير_يليمينتس` | `tests.datamodel.answer.test_tableanswerelement.test_table_answer_no_answer_elements` | دالة |
 | `تيستس_داتاموديل_انسوير_تيست_تابلينسويريليمينت_تيست_تابل_انسوير_يليمينت_ديسير` | `tests.datamodel.answer.test_tableanswerelement.test_table_answer_element_deser` | دالة |
