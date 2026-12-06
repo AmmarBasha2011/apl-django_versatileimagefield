@@ -1,0 +1,50 @@
+{
+ "dropped_for_unresolvable_path": [
+  {
+   "name": "تيستس_داتاموديل_انسوير_تيست_انسوير_تيست_بلانك_كويستيون_اسم",
+   "path": "tests.datamodel.answer.test_answer.test_blank_question_name"
+  },
+  {
+   "name": "تيستس_داتاموديل_انسوير_تيست_انسوير_تيست_كويستيون_اسم",
+   "path": "tests.datamodel.answer.test_answer.test_question_name"
+  }
+ ],
+ "words_after": 575,
+ "funcs": 544,
+ "consts": 31,
+ "import_modules": [
+  "tests",
+  "tests.datamodel.answer.test_base",
+  "tests.datamodel.answer.test_columnmetadata",
+  "tests.datamodel.answer.test_tableanswerelement",
+  "tests.datamodel.test_acltrace",
+  "tests.datamodel.test_auto_complete_suggestion",
+  "tests.datamodel.test_datamodel_element",
+  "tests.datamodel.test_filelines",
+  "tests.datamodel.test_flow",
+  "tests.datamodel.test_flowtracehop",
+  "tests.datamodel.test_interface",
+  "tests.datamodel.test_primitives",
+  "tests.datamodel.test_referencelibrary",
+  "tests.datamodel.test_route",
+  "tests.datamodel.test_session",
+  "tests.datamodel.test_traceelement",
+  "tests.datamodel.test_traceevent",
+  "tests.filestack_helpers_test",
+  "tests.mock_pytket_backend",
+  "tests.nemo_text_processing.audio_based_utils.test_audio_based_utils",
+  "tests.nemo_text_processing.en.test_text_split",
+  "tests.nemo_text_processing.utils",
+  "tests.post_processor.discover_tests",
+  "tests.post_processor.test_settings",
+  "tests.qiskit_backend_test",
+  "tests.qiskit_convert_test",
+  "tests.security_test",
+  "tests.settings_base",
+  "tests.test_base58check",
+  "tests.test_cmresserializer",
+  "tests.test_f90nml",
+  "tests.test_scanner",
+  "tests.test_settings"
+ ]
+}
