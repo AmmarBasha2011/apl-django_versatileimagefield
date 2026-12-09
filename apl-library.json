@@ -1,20 +1,20 @@
 {
-  "name": "django_versatileimagefield",
-  "package": "django-versatileimagefield",
-  "version": "1.0.0",
-  "title": "مكتبة django_versatileimagefield — مكتبة tests للغة APL للغة APL",
-  "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
-  "entry": "django_versatileimagefield_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "django-versatileimagefield"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "django_versatileimagefield"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-django_versatileimagefield"
+ "name": "django_versatileimagefield",
+ "package": "django-versatileimagefield",
+ "version": "1.0.0",
+ "title": "مكتبة django_versatileimagefield للغة APL",
+ "description": "مكتبة tests للغة APL. كلمات عربية للغة APL تلف حزمة tests.",
+ "entry": "django_versatileimagefield_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "django-versatileimagefield"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "django_versatileimagefield"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-django_versatileimagefield"
 }
